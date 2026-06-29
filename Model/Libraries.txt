@@ -1,0 +1,13 @@
+version 3.11
+
+pip install opencv-python
+
+pip install ultralytics
+
+pip install mutagen
+
+pip install gtts
+
+pip install pyglet
+pip install pywhatkit
+
